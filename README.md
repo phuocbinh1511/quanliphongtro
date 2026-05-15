@@ -12,9 +12,11 @@ Hệ thống bao gồm 2 phân hệ rõ ràng: Cổng thông tin cho người th
 ## 👥 Thành viên nhóm & Phân công công việc
 > Tiến độ dự án được quản lý theo mô hình Agile/Scrum qua bảng Trello: [Quản lý phòng trọ](https://trello.com/b/5AKd03Ep/quản-ly-phong-trọ)
 
-* **Phạm Ngọc Phi (PN)**: Viết giới thiệu & Xác định yêu cầu chức năng, Tra cứu & Thống kê báo cáo.
-* **Hà Phước Bình (PB)**: Vẽ sơ đồ Use Case, Thiết kế UI cho Admin và User, Xây dựng chức năng Quản lý phòng & Khách thuê.
-* **Trương Văn Quang (QV)**: Vẽ sơ đồ ERD & Thiết kế CSDL, Xây dựng chức năng Tính tiền & Lập hóa đơn, Tổng hợp báo cáo vào Google Docs.
+| Họ và tên | Bí danh | Công việc phụ trách |
+| :--- | :---: | :--- |
+| **Phạm Ngọc Phi** | PN | <ul><li>Viết giới thiệu & Xác định yêu cầu chức năng.</li><li>Tra cứu & Thống kê báo cáo.</li></ul> |
+| **Hà Phước Bình** | PB | <ul><li>Vẽ sơ đồ Use Case.</li><li>Thiết kế UI cho Admin và User.</li><li>Xây dựng chức năng Quản lý phòng & Khách thuê.</li></ul> |
+| **Trương Văn Quang** | QV | <ul><li>Vẽ sơ đồ ERD & Thiết kế CSDL.</li><li>Xây dựng chức năng Tính tiền & Lập hóa đơn.</li><li>Tổng hợp báo cáo vào Google Docs.</li></ul> |
 
 ## 🚀 Tính năng nổi bật
 
@@ -30,7 +32,7 @@ Hệ thống bao gồm 2 phân hệ rõ ràng: Cổng thông tin cho người th
 ### 👤 Phân hệ Khách thuê (User)
 1. **Khám phá phòng trọ**: Tìm kiếm phòng trống theo khu vực, mức giá, loại hình.
 2. **Bảng điều khiển cá nhân**: Tóm tắt tình trạng lưu trú và nhắc nhở khoản thanh toán tiếp theo.
-3. **Thông tin hợp đồng**: Xem bản sao điện tử hợp đồng đã ký kết.
+3. **Thôngợp đồng**: Xem bản sao điện tử hợp đồng đã ký kết.
 4. **Lịch sử thanh toán**: Đối soát các hóa đơn đã đóng, khoản còn nợ và chi tiết từng dịch vụ.
 5. **Báo cáo sự cố**: Gửi yêu cầu bảo trì kèm hình ảnh minh họa cho ban quản lý.
 
